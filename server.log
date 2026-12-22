@@ -1,0 +1,133 @@
+17:04:27 Connected: /127.0.0.1:64615
+17:04:33 /127.0.0.1:64615: LOGIN,364982
+17:04:56 /127.0.0.1:64615: SIGNUP,Khulan,B,483B2,4,true
+17:05:08 /127.0.0.1:64615: UNAVAILABLE
+17:05:10 /127.0.0.1:64615: AVAILABLE
+17:05:10 /127.0.0.1:64615: UNAVAILABLE
+17:05:11 /127.0.0.1:64615: AVAILABLE
+17:05:12 /127.0.0.1:64615: UNAVAILABLE
+17:05:13 /127.0.0.1:64615: AVAILABLE
+17:05:34 Disconnected: /127.0.0.1:64615
+17:05:34 Connected: /127.0.0.1:64617
+17:05:41 /127.0.0.1:64617: LOGIN,18297
+17:06:00 /127.0.0.1:64617: SIGNUP,Ryan,G,32g49,2,false
+17:06:02 Disconnected: /127.0.0.1:64617
+17:07:37 Connected: /127.0.0.1:64619
+17:07:55 /127.0.0.1:64619: LOGIN,2
+17:07:59 /127.0.0.1:64619: AVAILABLE
+17:08:02 Disconnected: /127.0.0.1:64619
+17:08:22 Connected: /127.0.0.1:64622
+17:08:26 /127.0.0.1:64622: LOGIN,2
+17:08:27 /127.0.0.1:64622: AVAILABLE
+17:08:37 /127.0.0.1:64622: UNAVAILABLE
+17:08:38 /127.0.0.1:64622: AVAILABLE
+17:08:39 Disconnected: /127.0.0.1:64622
+17:14:17 Connected: /[0:0:0:0:0:0:0:1]:64627
+17:24:03 /[0:0:0:0:0:0:0:1]:64627: RideShareApp sample-graph.csv driver.csv rider.csv
+17:25:34 /[0:0:0:0:0:0:0:1]:64627: nc localhost 5050
+17:25:43 /[0:0:0:0:0:0:0:1]:64627: java DriverApp
+17:25:50 Disconnected: /[0:0:0:0:0:0:0:1]:64627
+17:27:46 Connected: /[0:0:0:0:0:0:0:1]:64673
+17:27:49 /[0:0:0:0:0:0:0:1]:64673: LOGIN,2
+17:41:38 Connected: /[0:0:0:0:0:0:0:1]:64725
+17:41:42 /[0:0:0:0:0:0:0:1]:64725: LOGIN,2
+17:42:29 /[0:0:0:0:0:0:0:1]:64725: LOGIN,2
+17:44:39 /[0:0:0:0:0:0:0:1]:64725: SIGNUP,Lin,E,DC-9,7,false
+17:45:13 /[0:0:0:0:0:0:0:1]:64725: LOGIN,1
+17:45:17 /[0:0:0:0:0:0:0:1]:64725: AVAILABLE
+17:45:22 /[0:0:0:0:0:0:0:1]:64725: UNAVAILABLE
+17:45:34 /[0:0:0:0:0:0:0:1]:64725: AVAILABLE
+14:52:40 Connected: /[0:0:0:0:0:0:0:1]:49202
+14:53:07 /[0:0:0:0:0:0:0:1]:49202: SIGNUP,Grace,C,DC-17289,4,false
+14:53:35 Connected: /[0:0:0:0:0:0:0:1]:49206
+14:53:42 /[0:0:0:0:0:0:0:1]:49206: SIGNUP,Ana
+14:54:09 /[0:0:0:0:0:0:0:1]:49206: REQUEST,Standard,B,D,2
+14:56:02 /[0:0:0:0:0:0:0:1]:49202: CLAIM,1
+14:56:16 Disconnected: /[0:0:0:0:0:0:0:1]:49202
+14:56:51 Connected: /[0:0:0:0:0:0:0:1]:49219
+14:57:06 /[0:0:0:0:0:0:0:1]:49219: LOGIN,1
+14:57:21 /[0:0:0:0:0:0:0:1]:49219: AVAILABLE
+14:57:32 /[0:0:0:0:0:0:0:1]:49219: CLAIM,1
+14:57:36 /[0:0:0:0:0:0:0:1]:49219: START
+14:57:51 Disconnected: /[0:0:0:0:0:0:0:1]:49219
+14:58:19 Connected: /[0:0:0:0:0:0:0:1]:49223
+14:58:22 /[0:0:0:0:0:0:0:1]:49223: LOGIN,1
+14:58:39 Disconnected: /[0:0:0:0:0:0:0:1]:49206
+14:15:59 Driver app connected: /[0:0:0:0:0:0:0:1]:57321
+14:16:08 /[0:0:0:0:0:0:0:1]:57321: SIGNUP
+14:16:08 Driver app disconnected: /[0:0:0:0:0:0:0:1]:57321
+14:17:49 Driver app connected: /[0:0:0:0:0:0:0:1]:57325
+14:18:24 /[0:0:0:0:0:0:0:1]:57325: SIGNUP,Khulan,C,haajs-429,4,false
+14:18:24 Driver app disconnected: /[0:0:0:0:0:0:0:1]:57325
+22:18:08 Driver app connected: /[0:0:0:0:0:0:0:1]:51264
+22:18:29 /[0:0:0:0:0:0:0:1]:51264: SIGNUP,Khulan,C,D23689,4,false
+22:18:29 Driver 1with name Khulansigned up
+22:18:53 Rider app connected: /[0:0:0:0:0:0:0:1]:51267
+22:18:58 /[0:0:0:0:0:0:0:1]:51267: SIGNUP,Ana
+22:18:58 Rider 2with name Anasigned up
+22:19:10 /[0:0:0:0:0:0:0:1]:51267: REQUEST,Standard,B,D,2
+22:19:10 Rider 2 requested ride 1
+22:19:49 /[0:0:0:0:0:0:0:1]:51264: CLAIM.1
+22:19:54 /[0:0:0:0:0:0:0:1]:51264: CLAIM,1
+22:19:54 Driver 1 claimed ride 1
+22:20:11 /[0:0:0:0:0:0:0:1]:51264: q
+22:15:48 Driver app connected: /[0:0:0:0:0:0:0:1]:64740
+22:15:53 /[0:0:0:0:0:0:0:1]:64740: SIGNUP
+22:16:16 /[0:0:0:0:0:0:0:1]:64740: SIGNUP,Khulan,A,sdbj4379,4,false
+22:16:16 Driver 1with name Khulansigned up
+22:16:32 /[0:0:0:0:0:0:0:1]:64740: UNAVAILABLE
+22:16:32 Driver 1 is UNAVAILABLE
+22:16:39 /[0:0:0:0:0:0:0:1]:64740: AVAILABLE
+22:16:39 Driver 1 is AVAILABLE
+10:04:02 Driver app connected: /[0:0:0:0:0:0:0:1]:49927
+10:04:09 /[0:0:0:0:0:0:0:1]:49927: LOGIN,Khulan
+10:04:22 /[0:0:0:0:0:0:0:1]:49927: LOGIN,1
+10:04:22 Driver 1with name Khulanlogged in
+10:04:32 /[0:0:0:0:0:0:0:1]:49927: UNAVAILABLE
+10:04:32 Driver 1 is UNAVAILABLE
+10:04:44 /[0:0:0:0:0:0:0:1]:49927: AVAILABLE
+10:04:44 Driver 1 is AVAILABLE
+10:05:11 Rider app connected: /[0:0:0:0:0:0:0:1]:49929
+10:05:18 /[0:0:0:0:0:0:0:1]:49929: LOGIN,2
+10:05:18 Rider 2with name Manamilogged in
+10:05:45 /[0:0:0:0:0:0:0:1]:49929: REQUEST,C,G
+10:10:37 /[0:0:0:0:0:0:0:1]:49929: REQUEST,Standard,C,F,4
+10:10:37 Rider 2 requested ride 1
+10:11:26 /[0:0:0:0:0:0:0:1]:49927: CLAIM,1
+10:11:26 Driver 1 claimed ride 1
+10:11:39 /[0:0:0:0:0:0:0:1]:49927: START
+10:11:39 Driver 1 started ride 1
+10:11:54 /[0:0:0:0:0:0:0:1]:49927: COMPLETE
+10:11:54 Driver 1 completed ride 1
+10:12:47 /[0:0:0:0:0:0:0:1]:49929: REQUEST,Luxury,G,A,2
+10:12:47 Rider 2 requested ride 2
+13:15:09 /[0:0:0:0:0:0:0:1]:49929: status
+13:15:13 /[0:0:0:0:0:0:0:1]:49929: STATUS
+14:42:35 /[0:0:0:0:0:0:0:1]:49927: LOGIN,2
+14:42:40 /[0:0:0:0:0:0:0:1]:49927: LOGOUT
+15:21:31 Driver app connected: /[0:0:0:0:0:0:0:1]:52331
+15:21:49 Rider app connected: /[0:0:0:0:0:0:0:1]:52332
+15:23:12 /[0:0:0:0:0:0:0:1]:52332: SIGNUP,khulan,B,dc-37829,4,false
+15:23:41 /[0:0:0:0:0:0:0:1]:52331: SIGNUP,khulan,B,dc-3789,4,false
+15:23:41 Driver 1with name khulansigned up
+15:23:58 /[0:0:0:0:0:0:0:1]:52332: SIGNUP,khulan
+15:23:58 Rider 2with name khulansigned up
+15:24:32 /[0:0:0:0:0:0:0:1]:52332: REQUEST,Standard,G,C,2
+15:24:32 Rider 2 requested ride 1
+15:24:54 /[0:0:0:0:0:0:0:1]:52331: CLAIM,1
+15:24:54 Driver 1 claimed ride 1
+15:25:05 /[0:0:0:0:0:0:0:1]:52331: START
+15:25:05 Driver 1 started ride 1
+15:25:07 /[0:0:0:0:0:0:0:1]:52331: COMPLETE
+15:25:07 Driver 1 completed ride 1
+15:25:28 /[0:0:0:0:0:0:0:1]:52332: RATE,1,4
+15:25:28 Rider 2 rates driver from ride 1 with 4 stars
+15:25:38 /[0:0:0:0:0:0:0:1]:52331: RATE,1,2
+15:25:38 Driver 1 rates rider from ride 1 with 2 stars
+15:25:57 /[0:0:0:0:0:0:0:1]:52331: RATE,1,3
+15:25:57 Driver 1 rates rider from ride 1 with 3 stars
+15:26:03 /[0:0:0:0:0:0:0:1]:52332: RATE,1,4
+15:26:03 Rider 2 rates driver from ride 1 with 4 stars
+15:26:49 /[0:0:0:0:0:0:0:1]:52332: RIDE,1,5
+15:26:57 /[0:0:0:0:0:0:0:1]:52332: RATE,1,5
+15:26:57 Rider 2 rates driver from ride 1 with 5 stars
